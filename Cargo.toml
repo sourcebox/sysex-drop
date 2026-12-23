@@ -6,7 +6,6 @@ license = "MIT"
 edition = "2024"
 rust-version = "1.95"
 description = "Drag-and-drop MIDI SysEx dump utility"
-homepage = "https://github.com/sourcebox/sysex-drop"
 repository = "https://github.com/sourcebox/sysex-drop"
 
 [dependencies]
