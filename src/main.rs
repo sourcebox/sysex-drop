@@ -9,7 +9,7 @@ use std::sync::{Arc, Mutex};
 use std::time::Duration;
 
 use anyhow::{Result, anyhow};
-use eframe::egui::{
+use egui::{
     self, FontFamily, FontId, Margin,
     style::{Spacing, TextStyle},
     vec2,
