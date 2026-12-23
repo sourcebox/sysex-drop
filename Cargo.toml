@@ -21,6 +21,9 @@ simple_logger = "5.2.0"
 eframe = { version = "0.38.1", features = ["persistence"] }
 egui = { version = "0.38.1", features = ["persistence", "monochrome_emoji_fonts"] }
 
+[features]
+glow = ["eframe/glow"]
+
 [profile.release]
 strip = true
 

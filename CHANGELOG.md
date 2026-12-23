@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
+
+- `glow` feature for alternative graphics backend.
+
 ### Changed
 
 - Updated `eframe` dependency to `0.38.1`.
